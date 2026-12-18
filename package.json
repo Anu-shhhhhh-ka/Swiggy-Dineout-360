@@ -1,0 +1,38 @@
+{
+  "name": "dineout360",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "build:single": "SINGLE=1 vite build",
+    "server": "node server/index.mjs",
+    "start": "vite build && node server/index.mjs",
+    "test:db": "node supabase/tests/access_control.test.mjs",
+    "dev:backend": "node supabase/dev/local-supabase.mjs",
+    "test:e2e": "python3 tests/acceptance.py",
+    "test:unit": "vitest run src",
+    "test:v4": "python3 tests/acceptance_v4.py"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.1",
+    "lucide-react": "^1.94.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "oxlint": "^1.97.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.3",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^3.2.7"
+  }
+}

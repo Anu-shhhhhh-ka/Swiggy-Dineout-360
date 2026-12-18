@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /research-admin
+Disallow: /partner
+Disallow: /studio
